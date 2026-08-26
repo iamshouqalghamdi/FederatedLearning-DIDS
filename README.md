@@ -87,6 +87,8 @@ The proposed framework follows a distributed architecture consisting of multiple
 │ Scalability         │
 └─────────────────────┘
 ```
+Note: The architecture above represents the proposed research framework described in the graduation project report. It should not be interpreted as a representation of fully implemented software components unless corresponding implementation files are provided in this repository.
+
 # 👩‍💻 My Contributions
 
 My main contributions to the project focused on **IoT data processing, privacy preservation, and system evaluation**.
