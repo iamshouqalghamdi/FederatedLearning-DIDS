@@ -87,118 +87,170 @@ The proposed framework follows a distributed architecture consisting of multiple
 │ Scalability         │
 └─────────────────────┘
 
-Note: Some directories may contain additional implementation files depending on the final project version.
+# 👩‍💻 My Contributions
 
-👩‍💻 My Contributions
+My main contributions to the project focused on **IoT data processing, privacy preservation, and system evaluation**.
 
-My main contributions to the project focused on IoT data processing, privacy preservation, and system evaluation.
+### Stage 1 — IoT Data Processing & Privacy Preservation
 
-Stage 1 — IoT Data Processing & Privacy Preservation
+Responsible for the **IoT data processing layer**, including:
 
-Responsible for the IoT data processing layer, including:
+* Data preprocessing
+* Feature extraction
+* Data normalization
+* Adaptive Differential Privacy
+* Dynamic sensitivity assessment
+* Preparing privacy-preserved data for edge processing
 
-Data preprocessing
-Feature extraction
-Data normalization
-Adaptive Differential Privacy
-Dynamic sensitivity assessment
-Preparing privacy-preserved data for edge processing
-Stage 5 — Evaluation Framework
+### Stage 5 — Evaluation Framework
 
-Responsible for the evaluation and performance analysis framework, including:
+Responsible for the **evaluation and performance analysis framework**, including:
 
-Defining evaluation metrics
-Measuring detection performance
-Evaluating privacy-related performance
-Analyzing computational efficiency
-Evaluating Active Learning performance
-Generating experimental results and visualizations
-🧰 Technologies & Tools
+* Defining evaluation metrics
+* Measuring detection performance
+* Evaluating privacy-related performance
+* Analyzing computational efficiency
+* Evaluating Active Learning performance
+* Generating experimental results and visualizations
 
-The project uses a combination of machine learning, deep learning, federated learning, and data-processing technologies.
+---
 
-Programming & Data Processing
-Python
-NumPy
-Pandas
-Scikit-learn
-Deep Learning
-TensorFlow / TensorFlow Lite
-PyTorch
-1D-CNN
-GRU
-Autoencoder
-Federated Learning & Privacy
-Flower
-PySyft
-Differential Privacy
-DP-SGD
-Evaluation & Visualization
-Matplotlib
-Plotly
-Weights & Biases
-Jupyter Notebook
-Deployment & Infrastructure
-Docker
-PostgreSQL
-Redis
-Kubernetes
-📊 Results
+# 🧰 Technologies & Tools
 
-The experimental evaluation demonstrated strong detection performance across the tested configurations.
+The project uses a combination of **machine learning, deep learning, federated learning, and data-processing technologies**.
 
-The proposed full system combining CNN + GRU + Autoencoder + Decision Fusion achieved:
+### 🐍 Programming & Data Processing
 
-Configuration	Accuracy	F1-Score	Model Size
-Full System	99.98%	99.98%	0.74 MB
-CNN Only	99.98%	99.98%	0.37 MB
-GRU Only	99.94%	99.92%	0.35 MB
-Autoencoder Only	99.39%	99.39%	0.02 MB
+* Python
+* NumPy
+* Pandas
+* Scikit-learn
 
-The baseline 1D-CNN evaluation also reported a detection rate of approximately 99.99%, with very low false-positive and false-negative rates on the test dataset.
+### 🧠 Deep Learning
 
-🔐 Privacy Preservation
+* TensorFlow / TensorFlow Lite
+* PyTorch
+* 1D-CNN
+* GRU
+* Autoencoder
 
-Privacy is a core component of the proposed framework.
+### 🔐 Federated Learning & Privacy
+
+* Flower
+* PySyft
+* Differential Privacy
+* DP-SGD
+
+### 📊 Evaluation & Visualization
+
+* Matplotlib
+* Plotly
+* Weights & Biases
+* Jupyter Notebook
+
+### 🚀 Deployment & Infrastructure
+
+* Docker
+* PostgreSQL
+* Redis
+* Kubernetes
+
+---
+
+# 📊 Results
+
+The experimental evaluation demonstrated **strong detection performance** across the tested configurations.
+
+The proposed full system, combining **CNN + GRU + Autoencoder + Decision Fusion**, achieved:
+
+| Configuration    |   Accuracy |   F1-Score | Model Size |
+| ---------------- | ---------: | ---------: | ---------: |
+| **Full System**  | **99.98%** | **99.98%** |    0.74 MB |
+| CNN Only         |     99.98% |     99.98% |    0.37 MB |
+| GRU Only         |     99.94% |     99.92% |    0.35 MB |
+| Autoencoder Only |     99.39% |     99.39% |    0.02 MB |
+
+> **Note:** The baseline 1D-CNN evaluation also reported a detection rate of approximately **99.99%**, with very low false-positive and false-negative rates on the test dataset.
+
+---
+
+# 🔐 Privacy Preservation
+
+Privacy is a **core component** of the proposed framework.
 
 The system applies privacy-preserving mechanisms before sensitive IoT data leaves the local environment.
 
 The framework incorporates:
 
-Adaptive Differential Privacy
-Local data processing
-Privacy-aware Active Learning
-Federated model training
-Secure model aggregation
+* 🔒 Adaptive Differential Privacy
+* 🏠 Local data processing
+* 🎯 Privacy-aware Active Learning
+* 🤝 Federated model training
+* 🔐 Secure model aggregation
 
-The objective is to balance privacy, detection accuracy, and computational efficiency.
+The primary objective is to achieve a balance between:
 
-🚀 Key Features
-Distributed intrusion detection
-Privacy-preserving IoT data processing
-Hybrid CNN-GRU-Autoencoder architecture
-Federated Learning
-Active Learning
-Adaptive Differential Privacy
-Edge-based processing
-Comprehensive performance evaluation
-Resource-aware design for IoT environments
-📚 Project Type
+**Privacy ↔ Detection Accuracy ↔ Computational Efficiency**
 
-Graduation Project / Final Year Project
+---
 
-This project was developed as an academic research and implementation project focused on cybersecurity, IoT, edge computing, machine learning, and privacy-preserving distributed systems.
+# 🚀 Key Features
 
-👥 Team
+* Distributed intrusion detection
+* Privacy-preserving IoT data processing
+* Hybrid CNN-GRU-Autoencoder architecture
+* Federated Learning
+* Active Learning
+* Adaptive Differential Privacy
+* Edge-based processing
+* Comprehensive performance evaluation
+* Resource-aware design for IoT environments
 
-This project was developed collaboratively as a graduation project.
+---
 
-Each team member contributed to different components of the proposed framework, including system architecture, machine learning, federated learning, privacy preservation, implementation, and evaluation.
+# 📚 Project Type
 
-⚠️ Note
+**Graduation Project / Final Year Project**
 
-This repository contains an academic implementation and research prototype. Some datasets, trained models, or large generated files may not be included in the repository due to size, privacy, or reproducibility considerations.
+This project was developed as an **academic research and implementation project** focused on:
 
-📄 License
+* Cybersecurity
+* Internet of Things (IoT)
+* Edge Computing
+* Machine Learning
+* Privacy-Preserving Distributed Systems
 
-This project is intended for academic and educational purposes.
+---
+
+# 👥 Team
+
+This project was developed collaboratively as a **graduation project**.
+
+Each team member contributed to different components of the proposed framework, including:
+
+* System architecture
+* Machine learning
+* Federated learning
+* Privacy preservation
+* Implementation
+* Evaluation
+
+---
+
+# ⚠️ Note
+
+This repository contains an **academic implementation and research prototype**.
+
+Some datasets, trained models, or large generated files may not be included in the repository due to:
+
+* File size limitations
+* Privacy considerations
+* Reproducibility considerations
+
+> **Note:** Some directories may contain additional implementation files depending on the final project version.
+
+---
+
+# 📄 License
+
+This project is intended for **academic and educational purposes**.
