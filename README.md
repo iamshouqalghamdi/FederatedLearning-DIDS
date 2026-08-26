@@ -86,6 +86,9 @@ The proposed framework follows a distributed architecture consisting of multiple
 │ Privacy / Efficiency│
 │ Scalability         │
 └─────────────────────┘
+
+
+
 🔄 Processing Pipeline
 1. IoT Data Processing & Privacy Preservation
 
