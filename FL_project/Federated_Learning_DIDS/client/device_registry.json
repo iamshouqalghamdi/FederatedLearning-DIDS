@@ -1,0 +1,17 @@
+{
+  "device_id": "c57ef48aa1238e20",
+  "device_name": "sss",
+  "device_type": "edge",
+  "platform": "Windows",
+  "architecture": "AMD64",
+  "os_version": "10.0.19045",
+  "python_version": "3.11.13",
+  "registered_at": "2025-12-16T17:12:06.916114",
+  "last_seen": "2025-12-16T17:43:37.468254",
+  "firmware_version": "1.0.0",
+  "capabilities": {
+    "training": true,
+    "inference": true,
+    "offline_mode": true
+  }
+}
