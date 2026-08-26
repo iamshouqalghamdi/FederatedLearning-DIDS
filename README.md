@@ -86,7 +86,7 @@ The proposed framework follows a distributed architecture consisting of multiple
 │ Privacy / Efficiency│
 │ Scalability         │
 └─────────────────────┘
-
+```text
 # 👩‍💻 My Contributions
 
 My main contributions to the project focused on **IoT data processing, privacy preservation, and system evaluation**.
